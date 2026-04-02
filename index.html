@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>AS-GAD Hub</title>
+</head>
+<body>
+    <div class="main">
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="nav-content">
+                <a href="">AS-GAD Hub</a>
+                <ul>
+                    <li class="nav-link active"><a href="">Home</a></li>
+                    <li class="nav-link"><a href="">Announcements</a></li>
+                    <li class="nav-link "><a href="">Activities</a></li>
+                    <li class="nav-link"><a href="resources.html">Resources</a></li>
+                    
+                </ul>
+                <div class="nav-burger">
+                    <li class="nav-menu-burger"><a id="menubtn"><ion-icon name="grid-outline"></ion-icon></a></li>
+                </div>
+                
+            </div>
+            <div class="mobile-menu" id="mobile-menu" style="">
+                <ul>
+                    <li class="nav-link"><a href="">Home</a></li>
+                    <li class="nav-link"><a href="">Activities</a></li>
+                    <li class="nav-link"><a href="">Resources</a></li>
+                    
+                </ul>
+            </div>
+        </nav>
+        <!-- End Navbar -->
+         <div class="content">
+            <div class="main-content">
+                <!-- Hero Section -->
+                <section id="hero">
+                    <div class="hero-content">
+                        <div class="left">
+                            <h1>
+                                AS-GAD <br>
+                                <span>Information Hub</span>
+                            </h1>
+                            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quaerat soluta illum quas dolor tempora nemo fuga doloribus ducimus autem quia magnam atque voluptas magni ut, facere consectetur. Quod, ipsum aliquid.
+                            Est inventore dolorum laboriosam assumenda molestiae facere officia incidunt optio laborum tenetur, officiis nisi quaerat architecto accusantium! Omnis commodi esse in eum accusamus est aspernatur ullam ab, sit unde asperiores.</p>
+                            <div class="buttons">
+                                <a class="exploreBtn" href="resources.html">Explore Resources <ion-icon class="" name="arrow-forward-outline"></ion-icon></a><a class="activitiesBtn" href="">Activities <ion-icon name="calendar-outline"></ion-icon></a>
+                            </div>
+                        </div>
+                        <div class="right">
+                            <!-- <img src="/assets/images/GAD Banner.png" height="500" alt="" srcset=""> -->
+                        </div>
+                    </div>
+                </section>
+                <!-- End Section -->
+                 <section id="mission">
+                    <div class="mission-content">
+                        <p>OUR MISSION</p>
+                        <center><h1>Advocating for a balanced and just society for all genders.</h1></center>
+                        <center>Lorem ipsum dolor sit amet consectetur adipisicing elit</center>
+                    </div>
+                 </section>
+            </div>
+    </div>
+    <script>
+        const menubtn = document.getElementById('menubtn');
+        const menuitems = document.getElementById('mobile-menu')
+        menubtn.addEventListener('click', function(){
+            menuitems.classList.toggle('is-open');
+            
+        });
+    </script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="/assets/js/index.js"></script>
+</body>
+</html>

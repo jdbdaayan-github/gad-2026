@@ -1,0 +1,219 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+}
+.navbar{
+    background-color: blueviolet;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.2);
+    position: fixed;
+    top:0;
+    z-index: 100;
+}
+.nav-content{
+    width: 70%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav-content a{
+    color: #fff;
+    text-decoration: none;
+}
+.nav-content ul{
+    display: flex;
+    gap: 5px;
+}
+.nav-content ul li{
+    list-style-type: none;
+    padding: 10px;
+    border-bottom: 2px solid blueviolet;
+}
+.nav-content ul li.active{
+    border-bottom:2px solid orangered;
+}
+.nav-content ul li.nav-link:hover{
+    border-bottom:2px solid orangered;
+}
+.nav-content ul li.nav-menu{
+    color: #fff;
+    border-bottom: none !important;
+}
+.nav-content ul li.nav-menu:hover{
+    background-color: white;
+}
+.nav-content ul li a{
+   text-decoration: none;   
+    
+}
+.nav-burger{
+
+    display: none;
+}
+.nav-menu-burger{
+    list-style-type: none;
+    color: #fff;
+}
+.mobile-menu{
+    display: none;
+    padding: 5px 0;
+}
+.mobile-menu ul li{
+    padding: 2px 10px;
+}
+.mobile-menu ul li a{
+    text-decoration: none;
+    color:#fff;
+}
+.content{
+    display: flex;
+    align-items: center;
+}
+.main-content{
+    margin: auto;
+}
+#hero{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-content{
+    display: flex;
+    width: 70%;
+}
+.hero-content .left{
+    width: 50%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+.hero-content .left h1{
+   margin-bottom: 20px;
+   font-size: 50px;
+}
+.hero-content .left h1 span{
+   background: linear-gradient(to right, blueviolet, orangered);
+   -webkit-background-clip: text; /* Para sa Chrome, Safari, Edge */
+  background-clip: text;         /* Standard syntax */
+
+  /* 3. Gawing transparent ang orihinal na kulay ng text */
+  -webkit-text-fill-color: transparent; /* Para sa Chrome, Safari, Edge */
+  color: transparent;
+}
+.buttons .exploreBtn{
+    display: inline-flex;  /* Ginagawa nitong flex container ang button */
+    align-items: center;   /* Center vertically (pantay sa gitna) */
+    justify-content: center; /* Center horizontally (kung gusto mong nasa gitna lahat) */
+    gap: 8px;              /* Space sa pagitan ng text at ng icon */
+    text-decoration: none; /* Tanggalin ang underline ng link */
+    
+    /* Optional: Dagdag styling para magmukhang button */
+    padding: 10px 20px;
+    background-color: blueviolet;
+    color: white;
+    border-radius: 5px;
+}
+.buttons .activitiesBtn{
+    display: inline-flex;  /* Ginagawa nitong flex container ang button */
+    align-items: center;   /* Center vertically (pantay sa gitna) */
+    justify-content: center; /* Center horizontally (kung gusto mong nasa gitna lahat) */
+    gap: 8px;              /* Space sa pagitan ng text at ng icon */
+    text-decoration: none; /* Tanggalin ang underline ng link */
+    
+    /* Optional: Dagdag styling para magmukhang button */
+    padding: 10px 20px;
+    background-color: orangered;
+    color: white;
+    border-radius: 5px;
+}
+
+section{
+    height: 100vh;
+}
+
+
+.hero-content .right{
+    width: 50%;
+    background-image: url('/assets/images//GAD\ Banner.png');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    box-shadow: 0 5px 10px gray;
+    border-radius: 5px;
+    background-repeat: no-repeat;
+    transition: ease-in-out .5s;
+}
+.hero-content .right:hover{
+    transform: scale(1.02);
+}
+.buttons{
+    margin-top: 20px;
+    gap: 5px;
+    display: flex;
+}
+#mission{
+    background-color: #f8fafc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.mission-content{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+}
+.mission-content p{
+    margin: 0 auto;
+    color: orangered;
+    font-size: 14;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.mission-content h1{
+    margin: 0 auto;
+}
+@media (max-width: 640px) {
+    .nav-content{
+        width: 100%;
+        padding:10px;
+    }
+    .nav-content ul{
+        display: none;
+    }
+    .nav-burger{
+        display: block;
+    }
+    .navbar{
+        background-color: blueviolet;
+        width: 100%;
+        display: block;
+    }
+    .mobile-menu ul li:hover{
+        background-color: orangered;
+    }
+    .mobile-menu.is-open{
+        display: block;
+    }
+    .content{
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+    .hero-content{
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    .hero-content .right{
+        width: 100%;
+    }
+    .hero-content .left{
+        width: 100%;
+    }
+}
