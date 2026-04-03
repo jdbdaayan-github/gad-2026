@@ -4,6 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        /* Prevents the "Flash" of private content */
+        body { opacity: 0; transition: opacity 0.3s; }
+    </style>
+    
+    <script type="module" src="/assets/js/auth.js"></script>
+    
+    <script type="module" src="/assets/js/index.js"></script>
     <title>AS-GAD Hub</title>
 </head>
 <body>
@@ -56,13 +64,55 @@
                     </div>
                 </section>
                 <!-- End Section -->
+
+                <!-- Mission Section -->
                  <section id="mission">
                     <div class="mission-content">
                         <p>OUR MISSION</p>
                         <center><h1>Advocating for a balanced and just society for all genders.</h1></center>
                         <center>Lorem ipsum dolor sit amet consectetur adipisicing elit</center>
+                        <div class="cards">
+                            <div class="card">
+                                <ion-icon class="card-icon-1" name="shield-outline"></ion-icon>
+                                <h4>Privacy Policy</h4>
+                                Ensuring gender perspectives are integrated into all development policies.
+                            </div>
+                            <div class="card">
+                                <ion-icon class="card-icon-2" name="heart-outline"></ion-icon>
+                                <h4>Community Support</h4>
+                                <p>Fostering a supportive environment for marginalized gender groups.</p>
+                            </div>
+                            <div class="card">
+                                <ion-icon class="card-icon-3" name="people-outline"></ion-icon>
+                                <h4>Capacity Building</h4>
+                                <p>Providing training and resources to empower individuals and organizations.</p>
+                            </div>
+                        </div>
                     </div>
                  </section>
+                 <!-- End Section -->
+                <!-- Footer -->
+                 <footer>
+                        <div class="footer-content">
+                            <h4>AS GAD Information Hub</h4>
+                            <div id="location" style="padding: 50px 0;">
+                                <div class="map-container" style="width: 80%; margin: auto;">
+                                    <iframe 
+                                        width="100%" 
+                                        height="200" 
+                                        style="border:0; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1);" 
+                                        loading="lazy" 
+                                        allowfullscreen 
+                                        referrerpolicy="no-referrer-when-downgrade" 
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d61715.3340030234!2d121.0116!3d14.8127!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397af0e0a549d47%3A0x7d9f7f9d8a3a3a3!2sSan%20Jose%20del%20Monte%2C%20Bulacan!5e0!3m2!1sen!2sph!4v1712000000000!5m2!1sen!2sph">
+                                    </iframe>
+                                </div>
+                            </div>
+                            <hr>
+                            <center class="footer-foot">@2026 AS-GAD Information Hub | DSWD Philippines. All rights reserved.</center>
+                        </div>
+                 </footer>
+                <!-- End Footer -->
             </div>
     </div>
     <script>
@@ -75,6 +125,5 @@
     </script>
     <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-    <script src="/assets/js/index.js"></script>
 </body>
 </html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/assets/css/login.css">
+    <title>AS-GAD Hub</title>
+</head>
+<body>
+    <div class="login">
+        <div class="login-container">
+            <div class="login-title">
+                <h3>AS</h3>
+                <h4>AS-GAD Info Hub</h4>
+                <p>Sign in to start your session</p>
+            </div>
+            <center id="errorMessage" style="color: red; display: none;font-size:12px;margin-bottom: 20px;"></center>
+            <form action="" id="loginForm">
+            <div class="login-field">
+                <label>Username</label>
+                <input type="text" placeholder="Enter username">
+            </div>
+            <div class="login-field">
+                <label>Password</label>
+                <input type="password" id="login-pass" placeholder="Enter password">
+                <div class="show" id="toggleShow">Show</div>
+            </div>
+                <button type="submit" id="login-button">Sign-in</button>
+            </form>
+        </div>
+    </div>
+    <script>
+        const toggleShow = document.getElementById('toggleShow');
+        const pass = document.getElementById('login-pass');
+
+        toggleShow.addEventListener('click', () => {
+            if(toggleShow.textContent == "Show")
+            {
+                toggleShow.textContent="Hide";
+                pass.type = "text"
+            }
+            else{
+                toggleShow.textContent="Show";
+                pass.type = "password"
+            }
+            
+        })
+    </script>
+    <script type="module" src="/assets/js/index.js"></script>
+    <script type="module" src="/assets/js/login.js"> </script>
+</body>
+</html>

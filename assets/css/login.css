@@ -1,0 +1,78 @@
+@import url('/assets/css/style.css');
+
+.login{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8fafc;
+    height: 100vh;
+}
+.login-container{
+    padding: 20px 20px 40px 20px;
+    background-color: #fff;
+    border: 1px solid rgb(218, 217, 217);
+    border-radius: 5px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgb(224, 223, 223);
+}
+.login-field{
+    display:flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+.login-field label{
+    color: gray;
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+.login-field input{
+    padding: 5px;
+    border: 1px solid blueviolet;
+    color: gray;
+    border-radius: 4px;
+}
+.login-field input:focus{
+    outline: none;
+}
+.login-field .show{
+    margin-top: 5px;
+    color: blueviolet;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+#login-button{
+    padding: 5px 7px;
+    background-color: blueviolet;
+    border: 1px solid blueviolet;
+    cursor: pointer;
+    color: #fff;
+    border-radius: 4px;
+    text-decoration: none;
+}
+.login-title{
+    margin-bottom: 20px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.login-title h3{
+    background:linear-gradient(to right, blueviolet, orangered);
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 10px;
+    color: white;
+}
+.login-title h4{
+    background:linear-gradient(to right, blueviolet, orangered);
+    -webkit-background-clip: text; /* Para sa Chrome, Safari, Edge */
+    background-clip: text;   
+     -webkit-text-fill-color: transparent; /* Para sa Chrome, Safari, Edge */
+  color: transparent;
+  font-size: 18px;
+}
+.login-title p{
+    font-size: 12px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
